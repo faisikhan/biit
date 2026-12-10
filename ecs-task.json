@@ -1,11 +1,11 @@
 {
   "family": "node-app-tasks",
   "networkMode": "awsvpc",
-  "executionRoleArn": "arn:aws:iam::559050236729:role/ecsTaskExecutionRole",
+  "executionRoleArn": "arn:aws:iam::550670296225:role/ecsTaskExecutionRole",
   "containerDefinitions": [
     {
       "name": "node-web-app",
-      "image": "559050236729.dkr.ecr.us-east-1.amazonaws.com/dev/nodeimages:latest",
+      "image": "550670296225.dkr.ecr.ap-southeast-2.amazonaws.com/pseb-images:latest",
       "essential": true,
       "portMappings": [
         {
