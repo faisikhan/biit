@@ -2,7 +2,7 @@ name: Build and Deploy NodeJS App on AWS
 on:
   push:
     branches:
-    - main
+    - mainnnnnnn
   
 jobs:
   Build-App:
@@ -30,10 +30,10 @@ jobs:
         run: |
             docker push 550670296225.dkr.ecr.ap-southeast-2.amazonaws.com/pseb-images:latest
 
-      # - name: Revisions on ECS with Updated Docker Images
-      #   uses: aws-actions/amazon-ecs-deploy-task-definition@v1
-      #   with:
-      #     task-definition: ecs-task.json
-      #     service: node-app-srv-1
-      #     cluster: node-app-dev
-      #     wait-for-service-stability: true        
+      - name: Revisions on ECS with Updated Docker Images
+        uses: aws-actions/amazon-ecs-deploy-task-definition@v1
+        with:
+          task-definition: ecs-task.json
+          service: node-app-srv-1
+          cluster: node-app-dev
+          wait-for-service-stability: true        
